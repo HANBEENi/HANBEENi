@@ -4,7 +4,7 @@
 <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=HANBEENi&utm_content=farm">
 <img
   src="https://render.gitanimals.org/farms/HANBEENi"
-  width="600"
+  width="100vw"
   height="300"
 />
 </a>
