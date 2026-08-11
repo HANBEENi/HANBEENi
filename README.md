@@ -4,11 +4,10 @@
 <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=HANBEENi&utm_content=farm">
 <img
   src="https://render.gitanimals.org/farms/HANBEENi"
-  width="100vw"
-  height="300"
+  width="1000"
+  height="200"
 />
 </a>
-
 
 ### FE ( feat. Interactive Design Enthusiast )
 인터렉티브한 웹 경험과 감각적인 디자인을 구현하는 것을 좋아합니다
